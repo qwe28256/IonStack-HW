@@ -16,6 +16,7 @@
 | 机型 | 系统 | 内核 | 状态 |
 |---|---|---|---|
 | [Huawei Nova 6 5G（WLZ-AN00）](https://github.com/qwe28256/IonStack-HW/releases/tag/WLZ-AN00_5G) | HarmonyOS 4.2 | 5.10.43 | OK |
+| Huawei MatePad Pro 10.8 LTE（MRX-AL09） | HarmonyOS 4.2.0.208（104.2.0.208C00） | 5.10.43 | OK |
 | [Huawei MatePad Pro 10.8 WiFi（MRX-W19）](https://github.com/qwe28256/IonStack-HW/releases/tag/MRX-W19_WiFi) | HarmonyOS 4.2.0.208（104.2.0.208C00） | 5.10.43 | OK |
 | [Huawei Mate 40 Pro 5G（NOH-AN00）※](https://github.com/qwe28256/IonStack-HW/releases/tag/NOH-AN00_5G) | HarmonyOS 4.0.0.136 | 5.10.43 | [OK](https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk) |
 | [Huawei Mate 30 Pro 4G（LIO-AL00）※](https://github.com/qwe28256/IonStack-HW/releases/tag/LIO-AL00_4G) | HarmonyOS 4.2.0.136 | 5.10.43 | [OK](https://github.com/djakh564/LIO-AL00-Proot) |
